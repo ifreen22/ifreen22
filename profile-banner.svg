@@ -13,12 +13,12 @@
   <g fill="#8be9ef"><circle cx="870" cy="55" r="4"/><circle cx="952" cy="20" r="3"/><circle cx="1077" cy="68" r="5"/><circle cx="1142" cy="149" r="3"/><circle cx="1048" cy="222" r="4"/><circle cx="927" cy="199" r="3"/><circle cx="1002" cy="125" r="8"/></g>
   <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
     <rect x="46" y="46" width="4" height="24" rx="2" fill="#5ed7dd"/>
-    <text x="62" y="64" fill="#a9dbe1" font-size="16" font-weight="600" letter-spacing="3">ENGINEERING PORTFOLIO / 2027</text>
+    <text x="62" y="64" fill="#a9dbe1" font-size="16" font-weight="600" letter-spacing="3">ENGINEERING PORTFOLIO</text>
     <text x="46" y="127" fill="#f8fafc" font-size="54" font-weight="700" letter-spacing="-1.5">Ifreen Siddiqui</text>
     <text x="48" y="166" fill="#bce5e9" font-size="24" font-weight="500">Applied AI research · Software engineering</text>
     <text x="48" y="210" fill="#d6e1ee" font-size="19">B.Tech CSE (AI)  /  VIT Pune  /  Class of 2028</text>
     <rect x="891" y="178" width="261" height="42" rx="21" fill="#0b1729" stroke="#5ed7dd" stroke-opacity=".65"/>
     <circle cx="912" cy="199" r="4" fill="#5ed7dd"/>
-    <text x="924" y="205" font-size="15" font-weight="600" fill="#d6f7f7">OPEN TO SUMMER 2027</text>
+    <text x="924" y="205" font-size="15" font-weight="600" fill="#d6f7f7">AI / ML · SYSTEMS</text>
   </g>
 </svg>
