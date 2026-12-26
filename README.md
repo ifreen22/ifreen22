@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ifreen Siddiqui
+![Ifreen Siddiqui — Applied AI research and software engineering](./profile-banner.svg)
 
 **Pre-final-year B.Tech CSE (Artificial Intelligence) student · VIT Pune · Class of 2028**
 
@@ -10,16 +10,18 @@ Applied AI research · Machine learning systems · Backend & full-stack engineer
 
 **Open to Summer 2027 research and software engineering internships**
 
+[Research](#research--innovation) &nbsp;·&nbsp; [Projects](#selected-engineering-projects) &nbsp;·&nbsp; [Toolkit](#engineering-toolkit) &nbsp;·&nbsp; [Recognition](#achievements--recognition) &nbsp;·&nbsp; [Leadership](#leadership--community-engagement)
+
 </div>
 
 | Academic performance | Competitive engineering | Research & innovation | Leadership |
 | :---: | :---: | :---: | :---: |
-| **9.16 / 10** CGPA | **17 / 250** national finalists | **Conference presentation + patent** | **IEEE Technical Executive** |
+| **9.24 / 10** CGPA | **17 / 250** national finalists | **Conference presentation + patent** | **IEEE Technical Executive** |
 | VIT Pune | Jaipur Cybrathon · 3,000+ participating teams | Applied AI & interactive education | Events reaching 500+ attendees |
 
 ---
 
-## About me
+## 01 · About me
 
 I am a computer science and AI undergraduate interested in building reliable software systems and experimentally evaluating models that solve real-world problems. My work spans computer vision, explainable ML, workflow automation, and backend systems. I enjoy connecting research ideas with practical implementations: data pipelines, model evaluation, APIs, and user-facing applications.
 
@@ -42,7 +44,7 @@ I am a computer science and AI undergraduate interested in building reliable sof
 
 ### Smart Whiteboard & Interactive Classroom System
 
-**Patent co-inventor / contributor** · Educational technology and digitization of traditional boards.
+**Patent co-inventor** · Educational technology and digitization of traditional boards.
 
 [Patent evidence](https://acrobat.adobe.com/id/urn:aaid:sc:AP:8fc07e2c-b354-4cf1-8ee0-cebfb6ccbb1f) · [Research & innovation evidence](https://ifreen-portfolio.vercel.app/#research-innovation)
 
@@ -101,7 +103,7 @@ I am a computer science and AI undergraduate interested in building reliable sof
 - **Avinya 4.0:** Selected for an internship opportunity through the national hackathon.
 - **Infosys Foundation STEM Scholar:** Competitive, interview-based selection.
 - **Industry-sponsored AI project:** Selected for a third-year engineering collaboration.
-- **Academic performance:** 9.16/10 CGPA; 96.39 MHT-CET percentile.
+- **Academic performance:** 9.24/10 CGPA; 96.39 MHT-CET percentile.
 
 [Achievements and supporting documentation](https://ifreen-portfolio.vercel.app/#certifications) · [Evidence Hub](https://ifreen-portfolio.vercel.app/#proof-center)
 
