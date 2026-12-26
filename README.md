@@ -1,305 +1,137 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7DD3FC&height=200&section=header&text=Ifreen%20Siddiqui&fontSize=50&fontColor=1a1a2e&animation=twinkling&fontAlignY=35&desc=AI%20%2F%20Machine%20Learning%20Intern%20%7C%20B.Tech%20CSE-AI%2C%20VIT%20Pune&descAlignY=55&descSize=18&descColor=1a1a2e" width="100%"/>
+# Ifreen Siddiqui
 
-<a href="https://github.com/ifreen22">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Intern+%7C+Full-Stack+Developer;Building+with+Python%2C+TensorFlow+%26+React.js;Infosys+STEM+Scholar+%7C+National+Hackathon+Finalist" alt="Typing SVG" />
-</a>
+**Pre-final-year B.Tech CSE (Artificial Intelligence) student · VIT Pune · Class of 2028**
 
-<br/>
+Applied AI research · Machine learning systems · Backend & full-stack engineering
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7DD3FC?style=for-the-badge&logo=github&logoColor=1a1a2e)
+[Portfolio](https://ifreen-portfolio.vercel.app/) · [Engineering Evidence Hub](https://ifreen-portfolio.vercel.app/#proof-center) · [LinkedIn](https://linkedin.com/in/ifreen) · [LeetCode](https://leetcode.com/u/ifreen2007/) · [Email](mailto:ifreensiddiqui22@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=ifreen22&color=7DD3FC&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/ifreen22?label=FOLLOWERS&style=for-the-badge&color=7DD3FC" alt="Followers"/>
+**Open to Summer 2027 research and software engineering internships**
 
 </div>
 
-<br/>
+| Academic performance | Competitive engineering | Research & innovation | Leadership |
+| :---: | :---: | :---: | :---: |
+| **9.16 / 10** CGPA | **17 / 250** national finalists | **Conference presentation + patent** | **IEEE Technical Executive** |
+| VIT Pune | Jaipur Cybrathon · 3,000+ participating teams | Applied AI & interactive education | Events reaching 500+ attendees |
 
 ---
 
-# 👩‍💻 About Me
+## About me
 
-🎓 Third-Year B.Tech Computer Science Engineering (Artificial Intelligence) Student at **Vishwakarma Institute of Technology (VIT), Pune**
+I am a computer science and AI undergraduate interested in building reliable software systems and experimentally evaluating models that solve real-world problems. My work spans computer vision, explainable ML, workflow automation, and backend systems. I enjoy connecting research ideas with practical implementations: data pipelines, model evaluation, APIs, and user-facing applications.
 
-📈 **CGPA:** 9.16 / 10
+- **Education:** Vishwakarma Institute of Technology, Pune · B.Tech in Computer Science and Engineering (Artificial Intelligence), 2024–2028.
+- **Research interests:** uncertainty-aware computer vision, human-in-the-loop AI, interpretable machine learning, anomaly detection, and dependable ML systems.
+- **Engineering interests:** API design, distributed-system fundamentals, observability, database design, and full-stack product development.
+- **Currently learning:** scalable ML infrastructure, model evaluation, system design, and data structures and algorithms.
 
-💻 Passionate about building scalable **Full Stack**, **Artificial Intelligence**, **Machine Learning**, and **Data Analytics** solutions that solve real-world problems.
+## Research & innovation
 
-🏆 National-Level Hackathon Finalist with experience developing AI-powered civic-tech applications, workflow automation platforms, and computer vision systems.
+### SecureSign — Offline Signature Verification with Confidence-Aware CNN Modeling
 
-🌱 Currently exploring
+**Co-author · ICSCSD 2026 · Accepted for presentation and presented**
 
-- System Design
-- Artificial Intelligence
-- Machine Learning
-- Computer Vision
-- Generative AI
-- Cloud Technologies
+- Developed a transfer-learning computer vision pipeline with ResNet50, TensorFlow and OpenCV for genuine/forged signature recognition.
+- Evaluated on a signature dataset; achieved **81.4% validation accuracy** in the reported experiment. Designed a three-way **Accept / Review / Reject** policy to make uncertain predictions available for human review.
+- Explored false acceptance and false rejection trade-offs rather than relying on accuracy alone.
 
----
+[Research paper](https://ifreen-portfolio.vercel.app/images/CNN_RESEARCH_PAPER_PDF2.pdf) · [Conference acceptance letter](https://ifreen-portfolio.vercel.app/images/ICSCSD2026_Acceptance_CNN.pdf)
 
-# 🚀 Current Focus
+### Smart Whiteboard & Interactive Classroom System
 
-✅ Full Stack Development
+**Patent co-inventor / contributor** · Educational technology and digitization of traditional boards.
 
-✅ Artificial Intelligence
+[Patent evidence](https://acrobat.adobe.com/id/urn:aaid:sc:AP:8fc07e2c-b354-4cf1-8ee0-cebfb6ccbb1f) · [Research & innovation evidence](https://ifreen-portfolio.vercel.app/#research-innovation)
 
-✅ Machine Learning
+### Research prototypes & ongoing work
 
-✅ Data Analytics
+| Research direction | Implementation and evaluation |
+| --- | --- |
+| **Intelligent workflow automation** | Request classification and priority routing; evaluated TF-IDF/SVM and logistic regression with cross-validation and error analysis. |
+| **SynapseOS — AI for campus infrastructure** | Multimodal complaint triage, explainable prioritization, defect detection and digital-twin concepts. Research and system development in progress. |
+| **SentinelOps — AIOps & MLOps** | Anomaly detection using Isolation Forest and One-Class SVM, SHAP explanations, observability, and human-approved remediation. Developed fault-injection scenarios and backend tests. |
+| **Financial risk prediction** | XGBoost-based bankruptcy risk classification, class-imbalance handling with SMOTE, and interpretable predictions. Reported ROC-AUC: **0.9505**. |
 
-✅ Computer Vision
+## Selected engineering projects
 
-✅ Software Engineering
+| Project | What I built | Stack / links |
+| --- | --- | --- |
+| **AWIS / Workflow Automation** | Role-based approvals, intelligent task routing, real-time tracking and dashboards. Selected for an internship opportunity at Avinya 4.0. | React, TypeScript, Firebase, REST APIs · [Code](https://github.com/ifreen22/awis-project) |
+| **CivicPulse / UrbanPulse** | AI-assisted civic issue classification, department routing, geospatial reporting, and real-time administrative workflows. National hackathon finalist project. | React, Node.js, Firebase, AI APIs · [Code](https://github.com/ifreen22/CivicPulse) · [Live demo](https://civic-pulse-rho-three.vercel.app/) |
+| **Financial Warning System** | End-to-end risk prediction, feature engineering, class-imbalance handling and a Streamlit dashboard with model explanations. | Python, XGBoost, SHAP, Streamlit · [Code](https://github.com/ifreen22/AI-Financial-Warning-System) · [Live demo](https://ai-financial-warning-system.streamlit.app/) |
+| **StudyPulse** | Full-stack student and faculty workspace for academic planning, tasks, course resources and analytics. | Next.js, TypeScript, Firebase · [Code](https://github.com/ifreen22/StudyPulse-Capstone) |
+| **MLOps coursework & capstone** | Practical ML lifecycle work including versioning, experiment tracking, API deployment, CI/CD and monitoring. | Python, MLflow, DVC, FastAPI, Docker · [Capstone](https://github.com/ifreen22/MLOPS_CP) · [Coursework](https://github.com/ifreen22/MLOPS_ASSIGN7) |
+| **Student Library Management System** | Database-backed book management, transactions and reporting using SQL views, stored procedures and triggers. | Flask, MySQL · [Code](https://github.com/ifreen22/Student-Library-Management-System) |
+| **VIT Campus Navigator** | C++ project applying core computer science and problem solving. | [Code](https://github.com/ifreen22/VIT-Campus-Navigator) |
+| **Engineering portfolio** | A responsive portfolio with project case studies, an evidence hub, and a technical skills overview. | TypeScript, React · [Code](https://github.com/ifreen22/ifreen-portfolio) · [Website](https://ifreen-portfolio.vercel.app/) |
 
----
+<details>
+<summary><b>Additional projects and research prototypes</b></summary>
 
-# 🌐 Connect With Me
+- **OrionFlow:** decision intelligence for tasks, routing, SLA-risk prediction, analytics and notifications.
+- **AskMyNotes:** retrieval-augmented assistant for PDF-based studying, with source citations.
+- **High-Concurrency Transaction & Banking Engine:** C++ practice in object-oriented design, concurrency and file persistence.
+- **E-Commerce Platform:** responsive storefront with search, routing and persistent cart state.
 
-<p align="center">
+[Explore project case studies](https://ifreen-portfolio.vercel.app/#projects)
 
-<a href="https://linkedin.com/in/ifreen">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
+</details>
 
-<a href="mailto:ifreensiddiqui22@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
-</a>
+## Engineering toolkit
 
-<a href="https://github.com/ifreen22">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+| Domain | Technologies & methods |
+| --- | --- |
+| **Programming** | Python · C++ · JavaScript / TypeScript · SQL |
+| **AI / ML** | TensorFlow / Keras · PyTorch · scikit-learn · XGBoost · OpenCV · YOLO · SHAP · NumPy · Pandas |
+| **Backend** | FastAPI · Flask · Node.js · Express.js · REST APIs · JWT · Prisma |
+| **Frontend** | React · Next.js · TypeScript · Tailwind CSS · Streamlit |
+| **Data & databases** | PostgreSQL · MySQL · Firebase / Firestore · SQLite · relational modeling · indexing |
+| **DevOps / MLOps** | Docker · Linux / Bash · Git · GitHub Actions · MLflow · DVC · Prometheus · Grafana |
+| **CS fundamentals** | Data structures & algorithms · OOP · operating systems · DBMS · computer networks |
 
-<a href="https://ifreen-portfolio.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
+[Technical toolkit and engineering practices](https://ifreen-portfolio.vercel.app/#skills)
 
-</p>
+## Achievements & recognition
 
----
+- **National Hackathon Finalist:** Rank **17 of 250 finalists**, Jaipur Cybrathon (3,000+ participating teams). [Finalist announcement](https://linkedin.com/feed/update/urn:li:activity:7434470676826079232/)
+- **Top 25 Finalist:** ACM-W India NariYukti Hackathon for an AI-powered solution.
+- **Avinya 4.0:** Selected for an internship opportunity through the national hackathon.
+- **Infosys Foundation STEM Scholar:** Competitive, interview-based selection.
+- **Industry-sponsored AI project:** Selected for a third-year engineering collaboration.
+- **Academic performance:** 9.16/10 CGPA; 96.39 MHT-CET percentile.
 
-# 💻 Tech Stack
+[Achievements and supporting documentation](https://ifreen-portfolio.vercel.app/#certifications) · [Evidence Hub](https://ifreen-portfolio.vercel.app/#proof-center)
 
-## Programming Languages
+## Leadership & community engagement
 
-<p>
+**IEEE Student Branch, VIT Pune — Technical Executive Committee Member** · August 2025–present
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,sql"/>
+- Helped organize technical events including **Tech Pe Charcha** with Naveen Reddy (Telusko), reaching 500+ attendees.
+- Designed and delivered a five-day API and LLM workflow automation workshop for 50+ junior students.
+- Supported AI and web-development outreach for school students and technical community activities at VIT.
 
-</p>
+[IEEE work](https://lnkd.in/p/dVsuZwTN) · [Leadership portfolio](https://ifreen-portfolio.vercel.app/#experience)
 
----
+## Selected credentials
 
-## Frontend
+- AWS Cloud Technology Consultant
+- Innovation and Entrepreneurship — Tecnológico de Monterrey
+- Advanced Software Engineering Job Simulation — Walmart Global Tech / Forage (virtual simulation)
+- Fundamentals of Machine Learning · Data Structures & Algorithms · Git & GitHub Essentials
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,react"/>
-
-</p>
-
----
-
-## Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
-
-</p>
-
----
-
-## Database & Cloud
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase"/>
-
-</p>
-
----
-
-## AI / Machine Learning
-
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- TensorFlow
-- Keras
-- OpenCV
-- Scikit-learn
-- NumPy
-- Pandas
-- Matplotlib
-- Power BI
-- Excel
-
----
-
-## Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman"/>
-
-</p>
-
-Jupyter Notebook • REST APIs • VS Code
-
----
-
-# 🚀 Featured Projects
-
-## 🏛 Multi-Zone Civic Issue Intelligence System
-
-> AI-powered civic complaint management platform that enables citizens to report public issues while helping authorities classify, prioritize, and resolve complaints efficiently.
-
-### Highlights
-
-- 🤖 AI-powered issue classification
-- ⚛ React.js Frontend
-- 🚀 Node.js & Express Backend
-- 🔥 Firebase Authentication
-- ☁ Firebase Realtime Database
-- 📍 Multi-zone complaint routing
-- 📊 Administrative Dashboard
-- 📱 Responsive UI
-
----
-
-## ⚙ Workflow Automation System
-
-Role-based workflow automation platform developed during **Avinya 4.0 Hackathon**, enabling employee-manager approval processes with secure authentication and intelligent workflow management.
-
-### Highlights
-
-- React.js
-- Firebase Authentication
-- REST APIs
-- Role-Based Access Control
-- Approval Workflow
-- Dashboard Analytics
-- Task Routing
-- Real-Time Status Tracking
-
----
-
-## ✍ CNN-Based Signature Verification System
-
-Deep Learning based signature verification system capable of classifying signatures using computer vision techniques and confidence scoring.
-
-### Highlights
-
-- TensorFlow & Keras
-- OpenCV
-- CNN Architecture
-- Flask Backend
-- Image Processing
-- Feature Extraction
-- Confidence Scoring
-- Real-Time Verification
-
----
-
-# 🏆 Hackathons & Achievements
-
-🏅 **Infosys STEM Scholar**
-
-Selected through an interview-based scholarship program.
-
----
-
-🏅 **Rank 17**
-
-Jaipur Cybrathon National Hackathon
-
-Top 17 among 3,000+ participating teams.
-
----
-
-🏅 **Top 25 Finalist**
-
-NariYukti Hackathon
-
-AI-Powered Machine Learning Solution.
-
----
-
-🏅 **Selected for Internship**
-
-Avinya 4.0 National Hackathon
-
----
-
-🎓 **CGPA: 9.16 / 10**
-
-Computer Science Engineering (Artificial Intelligence)
-
-VIT Pune
-
----
-
-# 📜 Certifications
-
-✔ Advanced Software Engineering Job Simulation
-
-**Walmart Global Tech | Forage**
-
----
-
-✔ Front-End Development Certification
-
----
-
-✔ Fundamentals of Machine Learning
-
----
-
-✔ AI Tools Workshop Certification
-
----
-
-# 👩‍💻 Leadership Experience
-
-### Executive Committee Member (Technical)
-
-**IEEE Student Branch, VIT Pune**
-
-- Organized technical workshops and hackathons.
-- Managed technical events with participation from 500+ students.
-- Mentored students in AI and Web Development.
-- Coordinated speakers, sponsorships, and technical activities.
-
----
-
-# 💭 Developer Philosophy
-
-> *"Technology creates the greatest impact when it's built to solve meaningful real-world problems."*
+[Credential evidence and certificate archive](https://ifreen-portfolio.vercel.app/#proof-center)
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### Let's collaborate
 
-If you like my work, feel free to ⭐ my repositories.
+I am interested in research and engineering opportunities involving applied ML, computer vision, trustworthy AI, distributed systems, and scientific software.
+
+[Portfolio](https://ifreen-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/ifreen) · [Email](mailto:ifreensiddiqui22@gmail.com)
 
 </div>
-
-<!--
-**ifreen22/ifreen22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
