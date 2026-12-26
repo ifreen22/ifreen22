@@ -13,7 +13,7 @@ Machine Learning &nbsp;·&nbsp; Research &nbsp;·&nbsp; Software Engineering
 <table>
 <tr>
 <td align="center" width="25%"><strong>9.24/10</strong><br><sub>CGPA</sub></td>
-<td align="center" width="25%"><strong>17/250</strong><br><sub>National finalists</sub></td>
+<td align="center" width="25%"><strong>17/250</strong><br><sub>National finalists out of 3000 teams</sub></td>
 <td align="center" width="25%"><strong>Research + Patent</strong><br><sub>Innovation</sub></td>
 <td align="center" width="25%"><strong>IEEE</strong><br><sub>Technical Executive</sub></td>
 </tr>
